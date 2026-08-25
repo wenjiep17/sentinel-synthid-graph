@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Sentinel-SynthID Graph: Leakage-Safe Graph-Temporal Fraud Detection"
+version: 0.1.0
+date-released: 2026-08-25
+license: Apache-2.0
+type: software
+authors:
+  - name: "Research Prototype Contributors"

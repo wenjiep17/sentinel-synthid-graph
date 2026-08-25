@@ -1,0 +1,21 @@
+seed: 20260825
+data:
+  n_applications: 4000
+  fraud_rate: 0.06
+  n_rings: 18
+  start_date: "2024-01-01"
+  days: 240
+  label_delay_days: 14
+split:
+  train_fraction: 0.60
+  validation_fraction: 0.20
+model:
+  risk_half_life_days: 40.0
+  min_entity_history: 2
+  max_iter: 120
+evaluation:
+  review_rate: 0.04
+  false_positive_cost: 35.0
+  missed_fraud_multiplier: 1.0
+  bootstrap_iterations: 60
+output_dir: artifacts
